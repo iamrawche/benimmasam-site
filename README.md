@@ -1,8 +1,9 @@
-# Benim Masam – site
+# benimmasam-site
 
-Rawche Games / Benim Masam için herkese açık sayfalar (GitHub Pages):
+Bu sayfalar taşındı. Eski GitHub Pages adresleri yeni adreslere yönlendirir:
 
-- Gizlilik politikası: https://iamrawche.github.io/benimmasam-site/gizlilik/
-- Hesap silme: https://iamrawche.github.io/benimmasam-site/hesap-silme/
+- Gizlilik politikası: https://rawchegames.com/benimmasam/gizlilik/
+- Hesap silme: https://rawchegames.com/benimmasam/hesap-silme/
+- Benim Masam: https://rawchegames.com/benimmasam/
 
-Kaynak: oyun reposundaki `site/` klasörü. Orada değişirse buraya da kopyalanır.
+Kaynak artık oyun reposunda: `server/rawchegames/site/benimmasam/`.
