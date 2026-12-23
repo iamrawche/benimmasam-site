@@ -6,4 +6,6 @@ Bu sayfalar taşındı. Eski GitHub Pages adresleri yeni adreslere yönlendirir:
 - Hesap silme: https://rawchegames.com/benimmasam/hesap-silme/
 - Benim Masam: https://rawchegames.com/benimmasam/
 
-Kaynak artık oyun reposunda: `server/rawchegames/site/benimmasam/`.
+Sitenin kaynağı: https://github.com/iamrawche/rawchegamessite
+
+Bu repo yalnız eski adresler çalışsın diye duruyor. Silme, adını değiştirme ve gizli yapma: GitHub Pages adresleri bozulur.
